@@ -18,7 +18,9 @@ jobs:
       - run: npm install
       - run: npx cap sync android
       - working-directory: android
-        run: ./gradlew assembleDebug
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: jorat-nashat-apk
