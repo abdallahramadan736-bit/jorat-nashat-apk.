@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">جرعة نشاط</string>
+    <string name="title_activity_main">جرعة نشاط</string>
+    <string name="package_name">com.abdallah.shafreterhaq</string>
+    <string name="custom_url_scheme">com.abdallah.shafreterhaq</string>
+</resources>
